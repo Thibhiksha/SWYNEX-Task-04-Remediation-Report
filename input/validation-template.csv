@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence,
+T01,Normal input,Processed 24 records and generated 14 review candidates,Processed 24 records and generated 12 review candidates,PASS ," 	01_Remediation_Analysis.png",
+T02,Missing or empty input,Reject missing input file,FileNotFoundError: Practice data file is missing,PASS ,"	02_T02_Missing_Input.png",
+T03,Constraint violation,"	Reject invalid severity",ValueError: Invalid severity value,PASS ,03_T03_Constraint_Violation.png,

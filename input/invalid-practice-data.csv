@@ -1,0 +1,4 @@
+
+event_id,asset,service,severity,event_type,decision
+TEST-001,LAB-01,Consultation,critical,login,allow
+

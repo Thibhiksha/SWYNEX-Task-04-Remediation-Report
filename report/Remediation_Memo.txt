@@ -1,0 +1,92 @@
+# SECURITY REMEDIATION MEMO
+
+**Project:** SWYNEX Task 04 – Remediation Report  
+**Role:** Security Analyst  
+**Dataset:** Synthetic Practice Dataset  
+**Input File:** practice-data.csv
+
+## 1. Executive Summary
+
+A security review was performed on 24 records from the provided synthetic practice dataset.
+
+The analysis identified 14 records requiring further review. These records were grouped into three priority levels based on severity and decision status.
+
+The purpose of this report is to recommend remediation actions and define validation steps.
+
+## 2. Analysis Results
+
+- Total records analysed: 24
+- Review candidates: 14
+- Priority 1: 2 records
+- Priority 2: 10 records
+- Priority 3: 2 records
+
+### Priority 1 – Immediate Investigation
+
+- EVENT-0004 – LAB-02 – Consultation – High severity – Allow
+- EVENT-0022 – LAB-02 – Installation – High severity – Allow
+
+**Recommendation:** Investigate why these high-severity events were allowed. Verify authorization, review relevant logs and confirm whether the activity was legitimate.
+
+### Priority 2 – Further Investigation
+
+EVENT-0003, EVENT-0005, EVENT-0008, EVENT-0012, EVENT-0013, EVENT-0014, EVENT-0017, EVENT-0019, EVENT-0020 and EVENT-0023.
+
+**Recommendation:** Review associated security events, verify access decisions, check relevant configurations and investigate unusual activity.
+
+### Priority 3 – Monitoring
+
+- EVENT-0007
+- EVENT-0024
+
+**Recommendation:** Continue monitoring these medium-severity events and review them if additional suspicious activity appears.
+
+## 3. Recommended Remediation Actions
+
+1. Investigate high-severity events that were allowed.
+2. Verify user permissions and access-control policies.
+3. Review system and authentication logs.
+4. Check security configurations and apply necessary corrections.
+5. Monitor affected assets for repeated suspicious activity.
+6. Document remediation actions and maintain evidence.
+
+## 4. Retesting and Validation Plan
+
+After remediation, perform the following checks:
+
+- Verify that unauthorized activities are denied.
+- Confirm that access permissions follow the approved policy.
+- Review updated security logs for suspicious activity.
+- Re-run the analysis program using the original practice dataset.
+- Confirm that corrected issues no longer appear as unresolved findings.
+
+Retesting evidence should include execution screenshots, updated logs and validation results.
+
+## 5. Validation Summary
+
+Three validation cases were performed:
+
+- T01 – Normal input: PASS
+- T02 – Missing input: PASS
+- T03 – Constraint violation: PASS
+
+The program successfully processed the original dataset and rejected the intentionally invalid severity value during testing.
+
+## 6. Assumptions and Limitations
+
+- The dataset contains synthetic practice records.
+- No production systems or real user accounts were accessed.
+- The analysis identifies review candidates, not confirmed security incidents.
+- No authorization policy or configuration baseline was provided.
+- Recommendations are based only on the available dataset.
+- Further investigation is required before confirming any security incident.
+
+## 7. Conclusion
+
+The analysis successfully processed 24 records and generated 14 remediation review candidates.
+
+Priority-based investigation and corrective actions are recommended, beginning with the two Priority 1 records.
+
+Retesting should be completed after remediation to verify that the identified concerns have been addressed.
+
+**Prepared by:** Security

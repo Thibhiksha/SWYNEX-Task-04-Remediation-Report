@@ -1,0 +1,15 @@
+event_id,asset,service,severity,event_type,decision,priority,review_reason
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny,Priority 2,High severity event requires investigation.
+EVENT-0004,LAB-02,Consultation,high,login,allow,Priority 1,High severity event was allowed. Immediate investigation recommended.
+EVENT-0005,LAB-03,Repair,high,login,deny,Priority 2,High severity event requires investigation.
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,Priority 3,Medium severity event should be monitored.
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,Priority 2,High severity event requires investigation.
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,Priority 2,High severity event requires investigation.
+EVENT-0013,LAB-02,Repair,high,access_denied,review,Priority 2,High severity event requires investigation.
+EVENT-0014,LAB-01,Consultation,high,login,review,Priority 2,High severity event requires investigation.
+EVENT-0017,LAB-01,Consultation,high,access_denied,review,Priority 2,High severity event requires investigation.
+EVENT-0019,LAB-01,Consultation,medium,configuration_change,review,Priority 2,Medium severity event requires manual review.
+EVENT-0020,LAB-02,Repair,high,login,review,Priority 2,High severity event requires investigation.
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,Priority 1,High severity event was allowed. Immediate investigation recommended.
+EVENT-0023,LAB-01,Consultation,medium,configuration_change,review,Priority 2,Medium severity event requires manual review.
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,Priority 3,Medium severity event should be monitored.
